@@ -1,0 +1,8 @@
+celery
+redis
+flask
+opencv-python
+requests
+numpy
+opencv-contrib-python
+
